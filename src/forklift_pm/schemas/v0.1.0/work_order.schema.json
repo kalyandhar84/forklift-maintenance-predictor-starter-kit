@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmhe.org/schemas/forklift-pm/v0.1.0/work_order.schema.json",
+  "title": "Forklift Maintenance Work Order",
+  "type": "object",
+  "required": [
+    "work_order_id",
+    "equipment_id",
+    "opened_at",
+    "priority",
+    "status"
+  ],
+  "properties": {
+    "work_order_id": {
+      "type": "string"
+    },
+    "equipment_id": {
+      "type": "string"
+    },
+    "opened_at": {
+      "type": "string"
+    },
+    "closed_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ]
+    },
+    "status": {
+      "type": "string"
+    },
+    "subsystem": {
+      "type": "string"
+    },
+    "problem_code": {
+      "type": "string"
+    },
+    "labor_hours": {
+      "type": "number"
+    }
+  },
+  "additionalProperties": true
+}

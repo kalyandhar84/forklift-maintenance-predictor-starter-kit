@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmhe.org/schemas/forklift-pm/v0.1.0/feature_row.schema.json",
+  "title": "Forklift Feature Row",
+  "type": "object",
+  "required": [
+    "equipment_id"
+  ],
+  "properties": {
+    "equipment_id": {
+      "type": "string"
+    },
+    "battery_stress_index": {
+      "type": "number"
+    },
+    "thermal_stress_index": {
+      "type": "number"
+    },
+    "mechanical_stress_index": {
+      "type": "number"
+    },
+    "maintenance_debt_index": {
+      "type": "number"
+    }
+  },
+  "additionalProperties": true
+}

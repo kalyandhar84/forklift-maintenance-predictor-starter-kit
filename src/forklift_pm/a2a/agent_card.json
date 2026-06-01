@@ -1,0 +1,42 @@
+{
+  "name": "Forklift Maintenance Predictor Agent",
+  "description": "A maintenance intelligence agent that explains forklift failure risk, retrieves maintenance context, and creates CMMS ready triage briefs.",
+  "version": "0.1.0",
+  "url": "http://localhost:8080",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "skills": [
+    {
+      "id": "predict_forklift_failure_risk",
+      "name": "Predict forklift failure risk",
+      "description": "Score telemetry and explain likely maintenance risk by subsystem.",
+      "tags": [
+        "predictive maintenance",
+        "forklift",
+        "manufacturing ai"
+      ]
+    },
+    {
+      "id": "retrieve_maintenance_context",
+      "name": "Retrieve maintenance context",
+      "description": "Search approved maintenance playbooks for relevant guidance.",
+      "tags": [
+        "rag",
+        "maintenance",
+        "knowledge base"
+      ]
+    },
+    {
+      "id": "generate_cmms_work_order_brief",
+      "name": "Generate CMMS work order brief",
+      "description": "Create a technician ready summary with risk, evidence, and recommended action.",
+      "tags": [
+        "cmms",
+        "eam",
+        "agent handoff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmhe.org/schemas/forklift-pm/v0.1.0/maintenance_prediction.schema.json",
+  "title": "Forklift Maintenance Prediction",
+  "type": "object",
+  "required": [
+    "equipment_id",
+    "event_time",
+    "risk_score",
+    "risk_level",
+    "primary_subsystem",
+    "recommended_action"
+  ],
+  "properties": {
+    "equipment_id": {
+      "type": "string"
+    },
+    "event_time": {
+      "type": "string"
+    },
+    "risk_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "watch",
+        "plan_service",
+        "urgent",
+        "lockout_review"
+      ]
+    },
+    "primary_subsystem": {
+      "type": "string"
+    },
+    "remaining_useful_hours_est": {
+      "type": "number"
+    },
+    "recommended_action": {
+      "type": "string"
+    },
+    "explanations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

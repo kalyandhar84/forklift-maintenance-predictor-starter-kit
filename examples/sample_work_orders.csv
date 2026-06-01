@@ -1,0 +1,13 @@
+work_order_id,equipment_id,opened_at,closed_at,priority,status,subsystem,problem_code,labor_hours,parts_used,notes
+WO-00001,FLT-002,2026-01-04T06:00:00Z,2026-01-05T06:00:00Z,medium,closed,battery,BATTERY_RISK,1.32,controller fan,Generated work order for battery risk on FLT-002
+WO-00002,FLT-004,2026-01-02T14:00:00Z,2026-01-05T14:00:00Z,high,closed,battery,BATTERY_RISK,0.54,none,Generated work order for battery risk on FLT-004
+WO-00003,FLT-004,2026-01-03T06:00:00Z,2026-01-05T06:00:00Z,high,closed,battery,BATTERY_RISK,5.49,mast chain,Generated work order for battery risk on FLT-004
+WO-00004,FLT-003,2026-01-02T06:00:00Z,2026-01-07T06:00:00Z,high,closed,battery,BATTERY_RISK,5.5,controller fan,Generated work order for battery risk on FLT-003
+WO-00005,FLT-001,2026-01-01T06:00:00Z,2026-01-02T06:00:00Z,medium,closed,mast,MAST_RISK,4.06,mast chain,Generated work order for mast risk on FLT-001
+WO-00006,FLT-004,2026-01-04T06:00:00Z,2026-01-06T06:00:00Z,critical,closed,battery,BATTERY_RISK,3.43,controller fan,Generated work order for battery risk on FLT-004
+WO-00007,FLT-002,2026-01-04T14:00:00Z,2026-01-05T14:00:00Z,medium,closed,battery,BATTERY_RISK,6.25,controller fan,Generated work order for battery risk on FLT-002
+WO-00008,FLT-003,2026-01-03T06:00:00Z,,high,open,motor_controller,MOTOR_CONTROLLER_RISK,2.36,none,Generated work order for motor_controller risk on FLT-003
+WO-00009,FLT-003,2026-01-04T06:00:00Z,,medium,open,battery,BATTERY_RISK,3.43,mast chain,Generated work order for battery risk on FLT-003
+WO-00010,FLT-003,2026-01-03T14:00:00Z,2026-01-04T14:00:00Z,high,closed,battery,BATTERY_RISK,4.16,none,Generated work order for battery risk on FLT-003
+WO-00011,FLT-002,2026-01-02T14:00:00Z,,critical,open,mast,MAST_RISK,5.7,none,Generated work order for mast risk on FLT-002
+WO-00012,FLT-005,2026-01-01T14:00:00Z,2026-01-03T14:00:00Z,critical,closed,battery,BATTERY_RISK,5.38,mast chain,Generated work order for battery risk on FLT-005

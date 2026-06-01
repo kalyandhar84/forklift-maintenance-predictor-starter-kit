@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forklift-maintenance-predictor"
+version = "0.1.0"
+description = "Predictive maintenance starter kit for forklift fleets, explainable maintenance risk, RAG, MCP, A2A, and manufacturing AI demos."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Kalyan Dhar"}
+]
+keywords = [
+  "forklift",
+  "predictive-maintenance",
+  "manufacturing-ai",
+  "material-handling",
+  "telematics",
+  "mcp",
+  "a2a",
+  "rag",
+  "azure-ai",
+  "openai"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: System :: Monitoring"
+]
+dependencies = [
+  "joblib>=1.3",
+  "jsonschema>=4.20",
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scikit-learn>=1.3"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0"
+]
+dashboard = [
+  "streamlit>=1.34"
+]
+api = [
+  "fastapi>=0.110",
+  "uvicorn>=0.27"
+]
+
+[project.scripts]
+forkliftpm = "forklift_pm.cli:main"
+forkliftpm-mcp = "forklift_pm.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+forklift_pm = [
+  "schemas/v0.1.0/*.json",
+  "a2a/*.json",
+  "mcp/*.json"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

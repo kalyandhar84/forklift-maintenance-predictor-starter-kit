@@ -1,0 +1,6 @@
+equipment_id,site_id,equipment_type,powertrain,commissioned_year,rated_capacity_kg,maintenance_policy,base_hour_meter
+FLT-001,site-001,tow_tractor,electric,2023,2000,risk_based,1294
+FLT-002,site-001,tow_tractor,electric,2024,1800,risk_based,8453
+FLT-003,site-001,reach_truck,electric,2020,2500,hours_based,4681
+FLT-004,site-001,reach_truck,electric,2017,1600,risk_based,9303
+FLT-005,site-001,order_picker,electric,2018,2500,risk_based,4412

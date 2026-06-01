@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmhe.org/schemas/forklift-pm/v0.1.0/telemetry_event.schema.json",
+  "title": "Forklift Maintenance Telemetry Event",
+  "type": "object",
+  "required": [
+    "event_time",
+    "equipment_id",
+    "site_id",
+    "hour_meter"
+  ],
+  "properties": {
+    "event_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "equipment_id": {
+      "type": "string"
+    },
+    "site_id": {
+      "type": "string"
+    },
+    "equipment_type": {
+      "type": "string"
+    },
+    "powertrain": {
+      "type": "string",
+      "enum": [
+        "electric",
+        "lpg",
+        "diesel",
+        "hydrogen",
+        "unknown"
+      ]
+    },
+    "hour_meter": {
+      "type": "number",
+      "minimum": 0
+    },
+    "utilization_minutes": {
+      "type": "number",
+      "minimum": 0
+    },
+    "lift_cycles": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "impacts_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "fault_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "battery_soc_pct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "battery_soh_pct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "hydraulic_pressure_bar": {
+      "type": "number"
+    },
+    "motor_temp_c": {
+      "type": "number"
+    },
+    "vibration_rms_mm_s": {
+      "type": "number"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmhe.org/schemas/forklift-pm/v0.1.0/failure_taxonomy.schema.json",
+  "title": "Forklift Failure Taxonomy",
+  "type": "object",
+  "properties": {
+    "subsystems": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "additionalProperties": true
+}

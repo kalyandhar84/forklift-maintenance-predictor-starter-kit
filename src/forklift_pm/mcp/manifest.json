@@ -1,0 +1,11 @@
+{
+  "name": "forklift-maintenance-predictor-mcp",
+  "version": "0.1.0",
+  "description": "MCP style tool layer for forklift maintenance prediction, RAG, and work order briefs.",
+  "command": "forkliftpm-mcp",
+  "tools": [
+    "score_telemetry_row",
+    "query_maintenance_kb",
+    "generate_work_order_brief"
+  ]
+}

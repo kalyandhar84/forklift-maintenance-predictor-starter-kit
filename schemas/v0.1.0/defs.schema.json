@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmhe.org/schemas/forklift-pm/v0.1.0/defs.schema.json",
+  "title": "Forklift PM Common Definitions",
+  "type": "object",
+  "$defs": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "watch",
+        "plan_service",
+        "urgent",
+        "lockout_review"
+      ]
+    },
+    "subsystem": {
+      "type": "string",
+      "enum": [
+        "battery",
+        "hydraulic",
+        "mast",
+        "tires_brakes",
+        "motor_controller",
+        "charger",
+        "unknown"
+      ]
+    }
+  }
+}

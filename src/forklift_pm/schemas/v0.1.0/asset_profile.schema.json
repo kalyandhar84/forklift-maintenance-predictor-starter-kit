@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openmhe.org/schemas/forklift-pm/v0.1.0/asset_profile.schema.json",
+  "title": "Forklift Asset Profile",
+  "type": "object",
+  "required": [
+    "equipment_id",
+    "site_id",
+    "equipment_type",
+    "powertrain"
+  ],
+  "properties": {
+    "equipment_id": {
+      "type": "string"
+    },
+    "site_id": {
+      "type": "string"
+    },
+    "equipment_type": {
+      "type": "string"
+    },
+    "powertrain": {
+      "type": "string"
+    },
+    "commissioned_year": {
+      "type": "integer"
+    },
+    "rated_capacity_kg": {
+      "type": "number"
+    },
+    "maintenance_policy": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
